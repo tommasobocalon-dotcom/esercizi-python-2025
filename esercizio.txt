@@ -1,0 +1,32 @@
+computer = {}
+notebook = ()
+tasto_accensione = {}
+mouse = {}
+barra_di_ricerca = {}
+browser = {}
+tastiera = {}
+mano = {}
+login = (nome_utente, password)
+3puntini =()
+sesta_icona= (dowload code)
+
+con(mano)cliccare(tasto_accensione)
+aspetta(1 minuto)
+if not login :
+    open (browser)
+else:
+    inserisci(login)
+
+apri(browser)
+digitare_in(barra_di_ricerca,"koogle.com")
+if not login:
+    cerca_in_alto_a_destra(serch) and scrivi("netflix movies and tv shows")
+else:
+    inseririsci(login) 
+    cerca_in_alto_a_destra(serch) and scrivi("netflix movies and tv shows")
+clicca("Netflix movies and tv shows: clustering", al_interno (Notebook))
+cerca_in_alto_a_destra(3puntini)
+clicca(6_icona)
+print (fatto)
+    
+
